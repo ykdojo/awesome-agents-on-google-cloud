@@ -76,6 +76,7 @@ Also:
 - [Memory Bank](https://docs.cloud.google.com/gemini-enterprise-agent-platform/scale/memory-bank) - Long-term memory that extracts and consolidates facts instead of storing raw transcripts.
 - [ADK sessions](https://adk.dev/sessions/session/) - Session-state backends: in-memory, your own Postgres, or managed Sessions.
 - [ADK memory](https://adk.dev/sessions/memory/) - Pluggable memory interface; Memory Bank is one backend among several.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Observability, evals, and security
 
